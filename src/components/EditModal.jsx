@@ -123,7 +123,7 @@ const EditModal = () => {
         />
         <div className="flex w-full gap-[10px]">
           <button className="grow-[1] py-[4px] px-[10px] hover:cursor-pointer rounded-[8px] bg-green-800 text-white hover:bg-green-600 active:bg-green-900">
-            add
+            edit
           </button>
           <button
             className="grow-[1] py-[4px] px-[10px] hover:cursor-pointer rounded-[8px] bg-yellow-900 text-white hover:bg-yellow-700 active:bg-yellow-950"
